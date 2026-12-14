@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+.ipynb_checkpoints/
+.venv/
+venv/
+data/grit/
+figures/network_dispersion_check.png
+*.tmp
